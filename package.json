@@ -1,0 +1,8 @@
+{
+  "name": "color-converter-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Color Converter API - convert colors between HEX, RGB and HSL in one call. Pure computation, $0.001 per call in USDC on Base via x402 (x402.org facilitator). Payouts go to the operator's agent wallet.",
+  "dependencies": {}
+}
